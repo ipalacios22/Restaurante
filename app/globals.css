@@ -1,26 +1,33 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f9fafb;
+  --color-bg-card: #ffffff;
+  --color-text-primary: #000000;
+  --color-text-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-accent: #ea580c;
+  --color-accent-hover: #c2410c;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #16a34a;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.dark {
+  --color-bg: #111111;
+  --color-bg-secondary: #1a1a1a;
+  --color-bg-card: #1a1a1a;
+  --color-text-primary: #ffffff;
+  --color-text-muted: #ffffff;
+  --color-border: #333333;
+  --color-accent: #ea580c;
+  --color-accent-hover: #c2410c;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #16a34a;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
   font-family: Arial, Helvetica, sans-serif;
 }
